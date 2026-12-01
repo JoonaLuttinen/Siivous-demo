@@ -20,7 +20,7 @@ function WorksiteGrid() {
           status="Aktiivinen"
           size="Keskikokoinen"
           progression="Alussa"
-          employees={["Matti Meikäläinen", "Maija Virtanen"]}
+          employees={["Mikko Meikäläinen","Matti Pekka"]}
         />
 
         <WorksiteCard

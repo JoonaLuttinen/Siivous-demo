@@ -5,15 +5,14 @@ function WorksiteCard(props) {
   const statusClass = 
     props.status === "Aktiivinen" ? "active" : "upcoming"
 
-  let progressionClass = ""
-    
-    if (props.progression === "Alussa") {
-        progressionClass = "begun"
-    } else if (props.progression === "Puolivälissä") {
-        progressionClass = "middle"
-    } else if (props.progression === "Lopussa") {
-        progressionClass = "nearEnd"
-    }
+
+  const progressionClasses = {
+    "Alussa":"begun",
+    "Puolivälissä":"middle",
+    "Lopussa":"nearEnd"
+  }
+
+  const progressionClass = progressionClasses[props.progression] ?? ""
 
   return (
     <article className="worksite-card">

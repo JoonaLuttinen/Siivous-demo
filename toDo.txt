@@ -2,3 +2,4 @@ Kun uusia työmaita lisätään tarkista, että kaikki pakolliset tiedot on lis�
     jottei tule turhia erroreita
 
 Lisää mahdollisuus muokata työmaita siltä varalta, että siihen on liitetty väärät tiedot
+Employee card ei näytä testiä "Ei työnteijöitä" jos se saa tyhjän listan. Miksi?
