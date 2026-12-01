@@ -115,6 +115,24 @@ h2 {
   background-color: currentColor;
 }
 
+.worksite-progression {
+  font-size: 13px;
+  color: #64748b;
+  margin: 8px 0;
+}
+
+.worksite-progression.begun {
+  color:brown
+}
+
+.worksite-progression.middle {
+  color:#b45309
+}
+
+.worksite-progression.nearEnd {
+  color:#15803d
+}
+
 .worksite-size {
   font-size: 13px;
   color: #64748b;
