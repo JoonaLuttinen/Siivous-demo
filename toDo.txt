@@ -2,4 +2,8 @@ Kun uusia työmaita lisätään tarkista, että kaikki pakolliset tiedot on lis�
     jottei tule turhia erroreita
 
 Lisää mahdollisuus muokata työmaita siltä varalta, että siihen on liitetty väärät tiedot
-Employee card ei näytä testiä "Ei työnteijöitä" jos se saa tyhjän listan. Miksi?
+worksite kortti ei näytä testiä "Ei työnteijöitä" jos se saa tyhjän listan. Miksi?
+Kyky sortata worksite kortteja esim. työntekijämäärän, worksiten progressin tai työmaan suuruuden perusteella
+Työntekijät voivat olla myös saikulla tai pois muusta syystä
+worksite korttien muokkaaminen site, että progression puuttumisesta huolimatta korttien linjaus on sama
+Uuden työkohteen lisäämisessä pitää käyttäjä pakottaa valitsemaan kaikki vaihtoehdot. Jos esim status puuttuu, ei työmaa pääse filtteröinnin läpi

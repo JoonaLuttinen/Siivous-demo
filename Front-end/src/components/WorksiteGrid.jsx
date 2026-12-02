@@ -1,7 +1,13 @@
 
 import WorksiteCard from './WorksiteCard'
+import { getEmployeeNames } from '../utils/employeeUtils'
+import { sortWorksites } from '../utils/worksiteUtisl'
 
-function WorksiteGrid() {
+
+
+function WorksiteGrid(props) {
+  const sortedWorksites = sortWorksites(props.worksites)
+
   return (
     <section className="worksite-grid">
 
@@ -15,53 +21,16 @@ function WorksiteGrid() {
 
       <div className="worksite-grid-content">
 
-        <WorksiteCard
-          name="Toimisto A"
-          status="Aktiivinen"
-          size="Keskikokoinen"
-          progression="Alussa"
-          employees={["Mikko Meikäläinen","Matti Pekka"]}
-        />
-
-        <WorksiteCard
-          name="Asunto B"
-          status="Aktiivinen"
-          size="Pieni"
-          progression="Puolivälissä"
-          employees={["Liisa Korhonen"]}
-        />
-
-        <WorksiteCard
-          name="Liiketila C"
-          status="Aktiivinen"
-          size="Suuri"
-          progression="Alussa"
-          employees={["Pekka Nieminen", "Anna Laine"]}
-        />
-
-        <WorksiteCard
-          name="Toimisto D"
-          status="Aktiivinen"
-          size="Keskikokoinen"
-          progression="Lopussa"
-          employees={["Mikko Rantanen"]}
-        />
-
-        <WorksiteCard
-          name="Asunto E"
-          status="Tulossa"
-          size="Pieni"
-          progression="Puolivälissä"
-          employees={[]}
-        />
-
-        <WorksiteCard
-          name="Liiketila F"
-          status="Tulossa"
-          size="Suuri"
-          progression="Lopussa"
-          employees={[]}
-        />
+        {sortedWorksites.map((worksite) => (
+          <WorksiteCard
+            key={worksite.id}
+            name={worksite.name}
+            status={worksite.status}
+            progression={worksite.progression}
+            size={worksite.size}
+            employees={getEmployeeNames(worksite.employees, props.employees)}
+          />
+        ))}
 
       </div>
 

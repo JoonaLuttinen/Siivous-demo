@@ -3,8 +3,10 @@ import Header from './components/Header'
 import Summary from './components/Summary'
 import WorksiteGrid from './components/WorksiteGrid'
 import EmployeePanel from './components/EmployeePanel'
-
 import './App.css'
+
+import worksites from './data/worksites'
+import employees from './data/employees'
 
 function App() {
   return (
@@ -18,7 +20,10 @@ function App() {
 
         <div className="dashboard">
 
-          <WorksiteGrid />
+          <WorksiteGrid
+            worksites={worksites}
+            employees={employees}
+          />
 
           <EmployeePanel />
 
