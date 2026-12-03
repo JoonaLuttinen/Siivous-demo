@@ -14,7 +14,7 @@ const worksites = [
     status: "Aktiivinen",
     progression: "Puolivälissä",
     size: "Pieni",
-    employees: [3]
+    employees: [3,1]
   },
   {
     id: 3,

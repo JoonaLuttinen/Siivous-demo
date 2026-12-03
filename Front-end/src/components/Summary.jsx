@@ -1,26 +1,34 @@
+import {
+  getAvailableEmployees
+} from '../utils/employeeUtils'
 
-function Summary() {
+import { 
+  findActiveWorksites,
+  findUpcomingWorksites
+} from '../utils/worksiteUtisl'
+
+function Summary(props) {
   return (
     <section className="summary">
 
       <div className="summary-card">
-        <h2>6</h2>
+        <h2>{findActiveWorksites(props.worksites).length}</h2>
         <p>Aktiiviset</p>
       </div>
 
       <div className="summary-card">
-        <h2>3</h2>
+        <h2>{findUpcomingWorksites(props.worksites).length}</h2>
         <p>Tulevat</p>
       </div>
 
       <div className="summary-card">
-        <h2>8</h2>
+        <h2>{props.employees.length}</h2>
         <p>Kaikki työntekijät</p>
       </div>
 
       <div className="summary-card">
-        <h2>2</h2>
-        <p>Vapaana</p>
+        <h2>{getAvailableEmployees(props.employees, props.worksites).length}</h2>
+        <p>Vapaana olevat työntekijät</p>
       </div>
 
     </section>

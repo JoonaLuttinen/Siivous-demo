@@ -1,12 +1,24 @@
 export function sortWorksites(worksites) {
 
-  const activeWorksites = worksites.filter(
+  const activeWorksites = findActiveWorksites(worksites)
+
+  const upcomingWorksites = findUpcomingWorksites(worksites)
+  
+  return [...activeWorksites, ...upcomingWorksites]
+}
+
+export function findActiveWorksites(worksites) {
+
+  return worksites.filter(
     worksite => worksite.status === "Aktiivinen"
   )
 
-  const upcomingWorksites = worksites.filter(
+}
+
+export function findUpcomingWorksites(worksites) {
+
+  return worksites.filter(
     worksite => worksite.status === "Tulossa"
   )
-
-  return [...activeWorksites, ...upcomingWorksites]
+ 
 }
