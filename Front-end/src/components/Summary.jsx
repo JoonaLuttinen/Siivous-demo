@@ -13,12 +13,12 @@ function Summary(props) {
 
       <div className="summary-card">
         <h2>{findActiveWorksites(props.worksites).length}</h2>
-        <p>Aktiiviset</p>
+        <p>Aktiiviset työmaat</p>
       </div>
 
       <div className="summary-card">
         <h2>{findUpcomingWorksites(props.worksites).length}</h2>
-        <p>Tulevat</p>
+        <p>Tulevat työmaat</p>
       </div>
 
       <div className="summary-card">
